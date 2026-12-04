@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# local environment
+.venv/
+__pycache__/
+*.pyc
+
+# runtime data: user database, logs, downloaded whisper model, cached catalog
+data/
